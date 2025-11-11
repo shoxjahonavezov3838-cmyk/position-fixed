@@ -1,0 +1,30 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #eedca2;
+  margin: 0;
+  padding: 20px;
+  line-height: 1.6;
+}
+
+.fixed-box {
+  position: fixed;
+  bottom: 800px;
+  right: 20px;
+  width: 90px;
+  height: 80px;
+  background: #ff0000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  border-radius: 30%;
+  font-weight: bold;
+}
+
+.fixed-box:hover{
+    background-color: chartreuse;
+}
+
+.element-vazifasi{
+    background-color: aqua;
+}
